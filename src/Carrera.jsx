@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import './App.css'
-import img1 from "./assets/imagenes/soft.jpg"
-import img2 from "./assets/imagenes/Unemi.jpg"
+import img1 from "./assets/imagenes/6.jpg"
+import img2 from "./assets/imagenes/8.jpg"
 
 
 function Carrera() {
-  const ref =  useRef();
+  const ref = useRef();
   const[visible, setVisible] = useState(false);
   useEffect(() =>{
     const observer = new IntersectionObserver(
@@ -21,8 +21,6 @@ function Carrera() {
 
     return () => observer.disconnect();
   }, [])
-
-
 
   return (
     <>

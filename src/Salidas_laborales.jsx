@@ -5,6 +5,10 @@ import img2 from './assets/imagenes/devops.jpg';
 import img3 from './assets/imagenes/data.png';
 import img4 from './assets/imagenes/ciberseguridad.jpg';
 import img5 from './assets/imagenes/arquitectura.jpeg';
+import img6 from './assets/imagenes/1.jpg'
+import img7 from './assets/imagenes/2.jpg'
+import img8 from './assets/imagenes/3.jpg'
+
 function Salidas({setStats}) {
 
     const ref = useRef()
@@ -22,7 +26,7 @@ function Salidas({setStats}) {
 
         if(entry.isIntersecting && !correr.current){
           correr.current  = true
-          //empieza animacion
+          
           let progress = 0
           
           const interval = setInterval(() => {
@@ -47,33 +51,78 @@ function Salidas({setStats}) {
 
   }, [setStats])
 
+const salidas = [
+    {
+      'nombre': 'Frontend',
+      'salario': '$1200',
+      'imagen': img1,
+      'nivel': 'Junior'
+    },
+    {
+      'nombre': 'DevOps',
+      'salario': '$1800',
+      'imagen': img2,
+      'nivel': 'Junior'
+    },
+    {
+      'nombre': 'Cientifico de datos',
+      'salario': '$2000',
+      'imagen': img3,
+      'nivel': 'Junior'
+    }, 
+    {
+      'nombre': 'Analista de software',
+      'salario': '$1600',
+      'imagen': img4,
+      'nivel': 'Junior'
+    },
+    {
+      'nombre': 'Arquitecto de software',
+      'salario': '$1500',
+      'imagen': img5,
+      'nivel': 'Junior'
+    },
+    {
+      'nombre': 'Hacker',
+      'salario': 'Pues lo que haya mijo',
+      'imagen': img6,
+      'nivel': 'depende'
+    },
+    {
+      'nombre': 'Entrevistador',
+      'salario': '$500',
+      'imagen': img7,
+      'nivel': 'cuanto fregaran?'
+    },
+    {
+      'nombre': 'Vibecoder',
+      'salario': 'no lo se',
+      'imagen': img8,
+      'nivel': 'ia'
+    }
+  ] 
+
+
  return (
     
+  
+
+
     <>
     <section id = "salidas" ref={ref} className="container">
-      <h2>Salidas laborales</h2>
-
+      <h2>Salidas laborales posibles</h2>
       <div className="grid">
-        <div className="card" onClick = {numeroClicks}>
-          <img src={img1} alt="Frontend" />
-          <p>Desarrolador Frontend</p>
-        </div>
-        <div className="card" onClick = {numeroClicks}>
-          <img src={img2} alt="DevOps" />
-          <p>Ingeniero de DevOps</p>
-        </div>
-        <div className="card" onClick = {numeroClicks}>
-          <img src={img3} alt="data" />
-          <p>Cientifico de datos</p>
-        </div>
-        <div className="card" onClick = {numeroClicks}>
-          <img src={img4} alt="Analista" />
-          <p>Analista de Software</p>
-        </div>
-        <div className="card" onClick = {numeroClicks}>
-          <img src={img5} alt="Arquitectura" />
-          <p>Arquitecto de software</p>
-        </div>
+        {salidas.map((salidas) => (
+          <div
+            key = {salidas.nombre}
+            className='card'
+            onClick={numeroClicks}
+          >
+            <img src={salidas.imagen}/>
+            <p>{salidas.nombre}</p>
+          </div>
+
+        ))}
       </div>
     </section>
     </>

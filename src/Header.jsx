@@ -1,5 +1,5 @@
 
-import heroImg from './assets/imagenes/software.jpg'
+import heroImg from './assets/imagenes/5.jpg'
 import './index.css'
 import './App.css'
 
@@ -14,7 +14,7 @@ function Header() {
     <header id = "inicio" className="hero" style={estilo}>
 
       <nav className="nav" >
-        <h1>Ingeniería de Software</h1>
+        <h1>El coso de software :D</h1>
 
         <ul>
           

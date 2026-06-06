@@ -8,10 +8,12 @@
 body {
   font-family: system-ui, sans-serif;
   background: #000000;
-  color: #064e3b; 
-
+  color:  #ff7300; 
+  
 }
-
+/* background-image{
+  opacity: 50%;
+} */
 #root {
   min-height: 100vh;
   display: flex;
